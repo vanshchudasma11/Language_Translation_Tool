@@ -54,5 +54,5 @@ No installation or API key is required.
 
 ---
 
-## 📂 Project Structure
+
 
